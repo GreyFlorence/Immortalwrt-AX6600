@@ -13,8 +13,8 @@ CONFIG_PACKAGE_fullconenat-sonic=y
 CONFIG_PACKAGE_luci-app-fullconenat-sonic=y
 
 # DoH 加密 DNS 代理（待命模式：默认禁用，由用户在后台按需开启）
-CONFIG_PACKAGE_https-dns-proxy=y
-CONFIG_PACKAGE_luci-app-https-dns-proxy=y
+CONFIG_PACKAGE_https-dns-proxy=n
+CONFIG_PACKAGE_luci-app-https-dns-proxy=n
 CONFIG_PACKAGE_ca-bundle=y
 
 CONFIG_PACKAGE_kmod-nf-ipt=n
@@ -75,11 +75,11 @@ CONFIG_PACKAGE_kmod-usb-dwc3=y
 CONFIG_PACKAGE_kmod-usb-net=y
 CONFIG_PACKAGE_kmod-usb-net-asix=y
 CONFIG_PACKAGE_kmod-usb-net-asix-ax88179=y
-CONFIG_PACKAGE_kmod-usb-net-cdc-eem=n
+CONFIG_PACKAGE_kmod-usb-net-cdc-eem=y
 CONFIG_PACKAGE_kmod-usb-net-cdc-ether=y
-CONFIG_PACKAGE_kmod-usb-net-cdc-mbim=n
-CONFIG_PACKAGE_kmod-usb-net-cdc-ncm=n
-CONFIG_PACKAGE_kmod-usb-net-cdc-subset=n
+CONFIG_PACKAGE_kmod-usb-net-cdc-mbim=y
+CONFIG_PACKAGE_kmod-usb-net-cdc-ncm=y
+CONFIG_PACKAGE_kmod-usb-net-cdc-subset=y
 CONFIG_PACKAGE_kmod-usb-net-huawei-cdc-ncm=y
 # iPhone USB 共享
 CONFIG_PACKAGE_kmod-usb-net-ipheth=y
